@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Data template="cGcBaseBuildingPartsTable">
+  <Property name="Parts">
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_ET">
+      <Property name="ID" value="_U_CG_ET" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_ET.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_NONOU">
+      <Property name="ID" value="_U_CG_NONOU" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_NONOU.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_ASANSB">
+      <Property name="ID" value="_U_CG_ASANSB" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_ASANSB.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_ET3">
+      <Property name="ID" value="_U_CG_ET3" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_ET3.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_ET4">
+      <Property name="ID" value="_U_CG_ET4" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_ET4.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_NONOU4">
+      <Property name="ID" value="_U_CG_NONOU4" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_NONOU4.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_PRESENCE">
+      <Property name="ID" value="_U_CG_PRESENCE" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_PRESENCE.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_JOUR">
+      <Property name="ID" value="_U_CG_JOUR" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_JOUR.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_TEMPETE">
+      <Property name="ID" value="_U_CG_TEMPETE" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_TEMPETE.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_CLIGNO">
+      <Property name="ID" value="_U_CG_CLIGNO" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_CLIGNO.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_MINUT">
+      <Property name="ID" value="_U_CG_MINUT" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_MINUT.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_PORTE">
+      <Property name="ID" value="_U_CG_PORTE" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_PORTE.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+    <Property name="Parts" value="GcBaseBuildingPart" _id="_U_CG_GENE">
+      <Property name="ID" value="_U_CG_GENE" />
+      <Property name="StyleModels">
+        <Property name="StyleModels" value="GcBaseBuildingPartStyleModel">
+          <Property name="Style" value="GcBaseBuildingPartStyle">
+            <Property name="Style" value="None" />
+          </Property>
+          <Property name="Model" value="TkModelResource">
+            <Property name="Filename" value="MODELS/CUSTOM/CG_LOGIQUE/U_CG_GENE.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+          <Property name="Inactive" value="TkModelResource">
+            <Property name="Filename" value="MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/UTILITYPARTS/MODULE_BATTERYS_LOD.SCENE.MBIN" />
+            <Property name="Seed" value="0" />
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+  </Property>
+</Data>

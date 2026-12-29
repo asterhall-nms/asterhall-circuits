@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Data template="cGcBaseBuildingPartsDataTable">
+  <Property name="PartsData">
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_ET" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_NONOU" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_ASANSB" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_ET3" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_ET4" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_NONOU4" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_PRESENCE" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_JOUR" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_TEMPETE" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_CLIGNO" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_MINUT" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_PORTE" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.299265" />
+            <Property name="Y" value="0.063881" />
+            <Property name="Z" value="0.009994" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.147145" />
+            <Property name="Y" value="0.426483" />
+            <Property name="Z" value="-0.060826" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.226529" />
+            <Property name="Y" value="0.166427" />
+            <Property name="Z" value="-0.181170" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.234195" />
+            <Property name="Y" value="0.178234" />
+            <Property name="Z" value="0.224891" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="-0.032535" />
+          <Property name="Y" value="0.245182" />
+          <Property name="Z" value="0.021861" />
+        </Property>
+        <Property name="Radius" value="0.323385" />
+      </Property>
+      <Property name="NodesCost" value="42" />
+      <Property name="TimeCost" value="69956" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="18" />
+      <Property name="InstanceNodesCost" value="0" />
+      <Property name="InstanceTimeCost" value="10000" />
+      <Property name="InstanceMeshesCost" value="0" />
+      <Property name="LastProfiledTimestamp" value="1793086340" />
+      <Property name="InstanceLastProfiledTimestamp" value="0" />
+    </Property>
+    <Property name="PartsData" value="GcBaseBuildingPartData">
+      <Property name="PartID" value="_U_CG_GENE" />
+      <Property name="Style" value="GcBaseBuildingPartStyle">
+        <Property name="Style" value="None" />
+      </Property>
+      <Property name="MagicData" value="TkMagicModelData">
+        <Property name="Vertices">
+          <Property name="Vertices">
+            <Property name="X" value="-0.754687" />
+            <Property name="Y" value="0.026638" />
+            <Property name="Z" value="0.576732" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.650571" />
+            <Property name="Y" value="0.028257" />
+            <Property name="Z" value="-0.646854" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.584462" />
+            <Property name="Y" value="1.517733" />
+            <Property name="Z" value="-0.288290" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="-0.406899" />
+            <Property name="Y" value="1.671378" />
+            <Property name="Z" value="0.260471" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.773111" />
+            <Property name="Y" value="0.028464" />
+            <Property name="Z" value="-0.613736" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.635880" />
+            <Property name="Y" value="0.026609" />
+            <Property name="Z" value="0.673216" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.446651" />
+            <Property name="Y" value="1.714398" />
+            <Property name="Z" value="-0.220157" />
+          </Property>
+          <Property name="Vertices">
+            <Property name="X" value="0.400759" />
+            <Property name="Y" value="1.642706" />
+            <Property name="Z" value="0.324464" />
+          </Property>
+        </Property>
+        <Property name="Centre">
+          <Property name="X" value="0.009212" />
+          <Property name="Y" value="0.870504" />
+          <Property name="Z" value="0.013181" />
+        </Property>
+        <Property name="Radius" value="1.124492" />
+      </Property>
+      <Property name="NodesCost" value="104" />
+      <Property name="TimeCost" value="144865" />
+      <Property name="PhysicsCost" value="1" />
+      <Property name="MeshesCost" value="60" />
+      <Property name="InstanceNodesCost" value="76" />
+      <Property name="InstanceTimeCost" value="96099" />
+      <Property name="InstanceMeshesCost" value="34" />
+      <Property name="LastProfiledTimestamp" value="1792902913" />
+      <Property name="InstanceLastProfiledTimestamp" value="1793428730" />
+    </Property>
+  </Property>
+</Data>

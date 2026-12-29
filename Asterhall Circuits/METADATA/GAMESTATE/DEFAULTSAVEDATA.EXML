@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Data template="cGcDefaultSaveData">
+  <Property name="State" value="GcPlayerStateData">
+    <Property name="KnownProducts">
+      <Property name="KnownProducts" value="U_CG_ET" />
+      <Property name="KnownProducts" value="U_CG_NONOU" />
+      <Property name="KnownProducts" value="U_CG_ASANSB" />
+      <Property name="KnownProducts" value="U_CG_ET3" />
+      <Property name="KnownProducts" value="U_CG_ET4" />
+      <Property name="KnownProducts" value="U_CG_NONOU4" />
+      <Property name="KnownProducts" value="U_CG_PRESENCE" />
+      <Property name="KnownProducts" value="U_CG_JOUR" />
+      <Property name="KnownProducts" value="U_CG_TEMPETE" />
+      <Property name="KnownProducts" value="U_CG_CLIGNO" />
+      <Property name="KnownProducts" value="U_CG_MINUT" />
+      <Property name="KnownProducts" value="U_CG_PORTE" />
+      <Property name="KnownProducts" value="U_CG_GENE" />
+    </Property>
+  </Property>
+</Data>

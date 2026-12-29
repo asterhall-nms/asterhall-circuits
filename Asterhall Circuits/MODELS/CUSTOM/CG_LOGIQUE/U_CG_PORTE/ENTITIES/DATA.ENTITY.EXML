@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Data template="cTkAttachmentData">
+  <Property name="Components">
+    <Property name="Components" value="GcTriggerActionComponentData" _index="0">
+      <Property name="GcTriggerActionComponentData">
+        <Property name="States">
+          <Property name="States" value="GcActionTriggerState" _id="CG_PORTE">
+            <Property name="Triggers">
+              <Property name="Triggers" value="GcActionTrigger" _index="0">
+                <Property name="Event" value="GcPlayerNearbyEvent">
+                  <Property name="GcPlayerNearbyEvent">
+                    <Property name="Distance" value="3.000000" />
+                  </Property>
+                </Property>
+              </Property>
+              <Property name="Triggers" value="GcActionTrigger" _index="1">
+                <Property name="Event" value="GcStateTimeEvent">
+                  <Property name="GcStateTimeEvent">
+                    <Property name="Seconds" value="2.000000" />
+                  </Property>
+                </Property>
+              </Property>
+            </Property>
+          </Property>
+        </Property>
+      </Property>
+    </Property>
+  </Property>
+</Data>

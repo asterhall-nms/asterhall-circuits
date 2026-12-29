@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Data template="TkLocalisationTable">
+	<Property name="Table">
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET_NAME" />
+			<Property name="English" value="AND BLOCK" />
+			<Property name="French" value="BLOC ET" />
+			<Property name="Italian" value="BLOCCO AND" />
+			<Property name="German" value="UND-BLOCK" />
+			<Property name="Spanish" value="BLOQUE Y" />
+			<Property name="Russian" value="БЛОК И" />
+			<Property name="Polish" value="BLOK I" />
+			<Property name="Dutch" value="EN-BLOK" />
+			<Property name="Portuguese" value="BLOCO E" />
+			<Property name="LatinAmericanSpanish" value="BLOQUE Y" />
+			<Property name="BrazilianPortuguese" value="BLOCO E" />
+			<Property name="SimplifiedChinese" value="与门模块" />
+			<Property name="TraditionalChinese" value="及閘模組" />
+			<Property name="TencentChinese" value="与门模块" />
+			<Property name="Korean" value="AND 블록" />
+			<Property name="Japanese" value="ANDブロック" />
+			<Property name="USEnglish" value="AND BLOCK" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET_NAME_L" />
+			<Property name="English" value="AND Block" />
+			<Property name="French" value="Bloc ET" />
+			<Property name="Italian" value="Blocco AND" />
+			<Property name="German" value="UND-Block" />
+			<Property name="Spanish" value="Bloque Y" />
+			<Property name="Russian" value="Блок И" />
+			<Property name="Polish" value="Blok I" />
+			<Property name="Dutch" value="EN-blok" />
+			<Property name="Portuguese" value="Bloco E" />
+			<Property name="LatinAmericanSpanish" value="Bloque Y" />
+			<Property name="BrazilianPortuguese" value="Bloco E" />
+			<Property name="SimplifiedChinese" value="与门模块" />
+			<Property name="TraditionalChinese" value="及閘模組" />
+			<Property name="TencentChinese" value="与门模块" />
+			<Property name="Korean" value="AND 블록" />
+			<Property name="Japanese" value="ANDブロック" />
+			<Property name="USEnglish" value="AND Block" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET_DESC" />
+			<Property name="English" value="Power flows only when both controls, A (front) and B (back), are powered." />
+			<Property name="French" value="Le courant passe seulement si les deux commandes, A (devant) et B (derrière), sont alimentées." />
+			<Property name="Italian" value="La corrente passa solo se entrambi i comandi, A (davanti) e B (dietro), sono alimentati." />
+			<Property name="German" value="Strom fließt nur, wenn beide Steuereingänge, A (vorne) und B (hinten), mit Strom versorgt sind." />
+			<Property name="Spanish" value="La corriente pasa solo si los dos controles, A (delante) y B (detrás), reciben energía." />
+			<Property name="Russian" value="Ток проходит, только если питание подано на оба управляющих входа: A (спереди) и B (сзади)." />
+			<Property name="Polish" value="Prąd płynie tylko wtedy, gdy oba wejścia sterujące, A (z przodu) i B (z tyłu), są zasilane." />
+			<Property name="Dutch" value="Er loopt alleen stroom als beide stuuringangen, A (voor) en B (achter), stroom krijgen." />
+			<Property name="Portuguese" value="A corrente passa apenas se os dois comandos, A (à frente) e B (atrás), tiverem energia." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa solo si los dos controles, A (delante) y B (detrás), reciben energía." />
+			<Property name="BrazilianPortuguese" value="A corrente passa somente se os dois comandos, A (na frente) e B (atrás), estiverem energizados." />
+			<Property name="SimplifiedChinese" value="只有两个控制端A（前）和B（后）都通电时，电流才会通过。" />
+			<Property name="TraditionalChinese" value="只有兩個控制端A（前）和B（後）都通電時，電流才會通過。" />
+			<Property name="TencentChinese" value="只有两个控制端A（前）和B（后）都通电时，电流才会通过。" />
+			<Property name="Korean" value="두 제어 단자 A(앞)와 B(뒤)에 모두 전력이 공급될 때만 전류가 흐릅니다." />
+			<Property name="Japanese" value="2つの制御端子A（前）とB（後ろ）の両方に電力が供給されているときだけ電流が流れる。" />
+			<Property name="USEnglish" value="Power flows only when both controls, A (front) and B (back), are powered." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_NONOU_NAME" />
+			<Property name="English" value="NOR BLOCK" />
+			<Property name="French" value="BLOC NON-OU" />
+			<Property name="Italian" value="BLOCCO NOR" />
+			<Property name="German" value="NICHT-ODER-BLOCK" />
+			<Property name="Spanish" value="BLOQUE NO-O" />
+			<Property name="Russian" value="БЛОК ИЛИ-НЕ" />
+			<Property name="Polish" value="BLOK LUB-NIE" />
+			<Property name="Dutch" value="NOF-BLOK" />
+			<Property name="Portuguese" value="BLOCO NÃO-OU" />
+			<Property name="LatinAmericanSpanish" value="BLOQUE NO-O" />
+			<Property name="BrazilianPortuguese" value="BLOCO NÃO-OU" />
+			<Property name="SimplifiedChinese" value="或非门模块" />
+			<Property name="TraditionalChinese" value="反或閘模組" />
+			<Property name="TencentChinese" value="或非门模块" />
+			<Property name="Korean" value="NOR 블록" />
+			<Property name="Japanese" value="NORブロック" />
+			<Property name="USEnglish" value="NOR BLOCK" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_NONOU_NAME_L" />
+			<Property name="English" value="NOR Block" />
+			<Property name="French" value="Bloc NON-OU" />
+			<Property name="Italian" value="Blocco NOR" />
+			<Property name="German" value="NICHT-ODER-Block" />
+			<Property name="Spanish" value="Bloque NO-O" />
+			<Property name="Russian" value="Блок ИЛИ-НЕ" />
+			<Property name="Polish" value="Blok LUB-NIE" />
+			<Property name="Dutch" value="NOF-blok" />
+			<Property name="Portuguese" value="Bloco NÃO-OU" />
+			<Property name="LatinAmericanSpanish" value="Bloque NO-O" />
+			<Property name="BrazilianPortuguese" value="Bloco NÃO-OU" />
+			<Property name="SimplifiedChinese" value="或非门模块" />
+			<Property name="TraditionalChinese" value="反或閘模組" />
+			<Property name="TencentChinese" value="或非门模块" />
+			<Property name="Korean" value="NOR 블록" />
+			<Property name="Japanese" value="NORブロック" />
+			<Property name="USEnglish" value="NOR Block" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_NONOU_DESC" />
+			<Property name="English" value="Power flows only when neither control, A (front) or B (back), is powered." />
+			<Property name="French" value="Le courant passe seulement si aucune des deux commandes, A (devant) et B (derrière), n'est alimentée." />
+			<Property name="Italian" value="La corrente passa solo se nessuno dei due comandi, A (davanti) e B (dietro), è alimentato." />
+			<Property name="German" value="Strom fließt nur, wenn keiner der beiden Steuereingänge, A (vorne) und B (hinten), mit Strom versorgt ist." />
+			<Property name="Spanish" value="La corriente pasa solo si ninguno de los dos controles, A (delante) y B (detrás), recibe energía." />
+			<Property name="Russian" value="Ток проходит, только если питание не подано ни на один управляющий вход: ни на A (спереди), ни на B (сзади)." />
+			<Property name="Polish" value="Prąd płynie tylko wtedy, gdy żadne z wejść sterujących, A (z przodu) ani B (z tyłu), nie jest zasilane." />
+			<Property name="Dutch" value="Er loopt alleen stroom als geen van beide stuuringangen, A (voor) en B (achter), stroom krijgt." />
+			<Property name="Portuguese" value="A corrente passa apenas se nenhum dos dois comandos, A (à frente) e B (atrás), tiver energia." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa solo si ninguno de los dos controles, A (delante) y B (detrás), recibe energía." />
+			<Property name="BrazilianPortuguese" value="A corrente passa somente se nenhum dos dois comandos, A (na frente) e B (atrás), estiver energizado." />
+			<Property name="SimplifiedChinese" value="只有两个控制端A（前）和B（后）都未通电时，电流才会通过。" />
+			<Property name="TraditionalChinese" value="只有兩個控制端A（前）和B（後）都未通電時，電流才會通過。" />
+			<Property name="TencentChinese" value="只有两个控制端A（前）和B（后）都未通电时，电流才会通过。" />
+			<Property name="Korean" value="두 제어 단자 A(앞)와 B(뒤) 어느 쪽에도 전력이 공급되지 않을 때만 전류가 흐릅니다." />
+			<Property name="Japanese" value="2つの制御端子A（前）とB（後ろ）のどちらにも電力が供給されていないときだけ電流が流れる。" />
+			<Property name="USEnglish" value="Power flows only when neither control, A (front) or B (back), is powered." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ASANSB_NAME" />
+			<Property name="English" value="A WITHOUT B BLOCK" />
+			<Property name="French" value="BLOC A SANS B" />
+			<Property name="Italian" value="BLOCCO A SENZA B" />
+			<Property name="German" value="A-OHNE-B-BLOCK" />
+			<Property name="Spanish" value="BLOQUE A SIN B" />
+			<Property name="Russian" value="БЛОК A БЕЗ B" />
+			<Property name="Polish" value="BLOK A BEZ B" />
+			<Property name="Dutch" value="A-ZONDER-B-BLOK" />
+			<Property name="Portuguese" value="BLOCO A SEM B" />
+			<Property name="LatinAmericanSpanish" value="BLOQUE A SIN B" />
+			<Property name="BrazilianPortuguese" value="BLOCO A SEM B" />
+			<Property name="SimplifiedChinese" value="A非B模块" />
+			<Property name="TraditionalChinese" value="A非B模組" />
+			<Property name="TencentChinese" value="A非B模块" />
+			<Property name="Korean" value="A NOT B 블록" />
+			<Property name="Japanese" value="A NOT Bブロック" />
+			<Property name="USEnglish" value="A WITHOUT B BLOCK" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ASANSB_NAME_L" />
+			<Property name="English" value="A WITHOUT B Block" />
+			<Property name="French" value="Bloc A SANS B" />
+			<Property name="Italian" value="Blocco A SENZA B" />
+			<Property name="German" value="A-OHNE-B-Block" />
+			<Property name="Spanish" value="Bloque A SIN B" />
+			<Property name="Russian" value="Блок A БЕЗ B" />
+			<Property name="Polish" value="Blok A BEZ B" />
+			<Property name="Dutch" value="A-ZONDER-B-blok" />
+			<Property name="Portuguese" value="Bloco A SEM B" />
+			<Property name="LatinAmericanSpanish" value="Bloque A SIN B" />
+			<Property name="BrazilianPortuguese" value="Bloco A SEM B" />
+			<Property name="SimplifiedChinese" value="A非B模块" />
+			<Property name="TraditionalChinese" value="A非B模組" />
+			<Property name="TencentChinese" value="A非B模块" />
+			<Property name="Korean" value="A NOT B 블록" />
+			<Property name="Japanese" value="A NOT Bブロック" />
+			<Property name="USEnglish" value="A WITHOUT B Block" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ASANSB_DESC" />
+			<Property name="English" value="Power flows only when control A (front) is powered and control B (back) is not." />
+			<Property name="French" value="Le courant passe seulement si la commande A (devant) est alimentée et que la commande B (derrière) ne l'est pas." />
+			<Property name="Italian" value="La corrente passa solo se il comando A (davanti) è alimentato e il comando B (dietro) non lo è." />
+			<Property name="German" value="Strom fließt nur, wenn Steuereingang A (vorne) mit Strom versorgt ist und Steuereingang B (hinten) nicht." />
+			<Property name="Spanish" value="La corriente pasa solo si el control A (delante) recibe energía y el control B (detrás) no." />
+			<Property name="Russian" value="Ток проходит, только если на управляющий вход A (спереди) питание подано, а на вход B (сзади) — нет." />
+			<Property name="Polish" value="Prąd płynie tylko wtedy, gdy wejście sterujące A (z przodu) jest zasilane, a wejście B (z tyłu) nie." />
+			<Property name="Dutch" value="Er loopt alleen stroom als stuuringang A (voor) stroom krijgt en stuuringang B (achter) niet." />
+			<Property name="Portuguese" value="A corrente passa apenas se o comando A (à frente) tiver energia e o comando B (atrás) não." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa solo si el control A (delante) recibe energía y el control B (detrás) no." />
+			<Property name="BrazilianPortuguese" value="A corrente passa somente se o comando A (na frente) estiver energizado e o comando B (atrás) não." />
+			<Property name="SimplifiedChinese" value="只有控制端A（前）通电且控制端B（后）未通电时，电流才会通过。" />
+			<Property name="TraditionalChinese" value="只有控制端A（前）通電且控制端B（後）未通電時，電流才會通過。" />
+			<Property name="TencentChinese" value="只有控制端A（前）通电且控制端B（后）未通电时，电流才会通过。" />
+			<Property name="Korean" value="제어 단자 A(앞)에 전력이 공급되고 제어 단자 B(뒤)에는 공급되지 않을 때만 전류가 흐릅니다." />
+			<Property name="Japanese" value="制御端子A（前）に電力が供給され、制御端子B（後ろ）に供給されていないときだけ電流が流れる。" />
+			<Property name="USEnglish" value="Power flows only when control A (front) is powered and control B (back) is not." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET3_NAME" />
+			<Property name="English" value="3-INPUT AND BLOCK" />
+			<Property name="French" value="BLOC ET À 3 ENTRÉES" />
+			<Property name="Italian" value="BLOCCO AND A 3 INGRESSI" />
+			<Property name="German" value="UND-BLOCK MIT 3 EINGÄNGEN" />
+			<Property name="Spanish" value="BLOQUE Y DE 3 ENTRADAS" />
+			<Property name="Russian" value="БЛОК И НА 3 ВХОДА" />
+			<Property name="Polish" value="BLOK I Z 3 WEJŚCIAMI" />
+			<Property name="Dutch" value="EN-BLOK MET 3 INGANGEN" />
+			<Property name="Portuguese" value="BLOCO E DE 3 ENTRADAS" />
+			<Property name="LatinAmericanSpanish" value="BLOQUE Y DE 3 ENTRADAS" />
+			<Property name="BrazilianPortuguese" value="BLOCO E DE 3 ENTRADAS" />
+			<Property name="SimplifiedChinese" value="三输入与门模块" />
+			<Property name="TraditionalChinese" value="三輸入及閘模組" />
+			<Property name="TencentChinese" value="三输入与门模块" />
+			<Property name="Korean" value="3입력 AND 블록" />
+			<Property name="Japanese" value="3入力ANDブロック" />
+			<Property name="USEnglish" value="3-INPUT AND BLOCK" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET3_NAME_L" />
+			<Property name="English" value="3-Input AND Block" />
+			<Property name="French" value="Bloc ET à 3 entrées" />
+			<Property name="Italian" value="Blocco AND a 3 ingressi" />
+			<Property name="German" value="UND-Block mit 3 Eingängen" />
+			<Property name="Spanish" value="Bloque Y de 3 entradas" />
+			<Property name="Russian" value="Блок И на 3 входа" />
+			<Property name="Polish" value="Blok I z 3 wejściami" />
+			<Property name="Dutch" value="EN-blok met 3 ingangen" />
+			<Property name="Portuguese" value="Bloco E de 3 entradas" />
+			<Property name="LatinAmericanSpanish" value="Bloque Y de 3 entradas" />
+			<Property name="BrazilianPortuguese" value="Bloco E de 3 entradas" />
+			<Property name="SimplifiedChinese" value="三输入与门模块" />
+			<Property name="TraditionalChinese" value="三輸入及閘模組" />
+			<Property name="TencentChinese" value="三输入与门模块" />
+			<Property name="Korean" value="3입력 AND 블록" />
+			<Property name="Japanese" value="3入力ANDブロック" />
+			<Property name="USEnglish" value="3-Input AND Block" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET3_DESC" />
+			<Property name="English" value="Power flows only when all three controls are powered. A and B are at the front, C at the back." />
+			<Property name="French" value="Le courant passe seulement si les trois commandes sont alimentées. A et B sont devant, C derrière." />
+			<Property name="Italian" value="La corrente passa solo se tutti e tre i comandi sono alimentati. A e B sono davanti, C è dietro." />
+			<Property name="German" value="Strom fließt nur, wenn alle drei Steuereingänge mit Strom versorgt sind. A und B sind vorne, C ist hinten." />
+			<Property name="Spanish" value="La corriente pasa solo si los tres controles reciben energía. A y B están delante, C detrás." />
+			<Property name="Russian" value="Ток проходит, только если питание подано на все три управляющих входа. A и B спереди, C сзади." />
+			<Property name="Polish" value="Prąd płynie tylko wtedy, gdy wszystkie trzy wejścia sterujące są zasilane. A i B są z przodu, C z tyłu." />
+			<Property name="Dutch" value="Er loopt alleen stroom als alle drie de stuuringangen stroom krijgen. A en B zitten voor, C achter." />
+			<Property name="Portuguese" value="A corrente passa apenas se os três comandos tiverem energia. A e B estão à frente, C atrás." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa solo si los tres controles reciben energía. A y B están delante, C detrás." />
+			<Property name="BrazilianPortuguese" value="A corrente passa somente se os três comandos estiverem energizados. A e B ficam na frente, C atrás." />
+			<Property name="SimplifiedChinese" value="只有三个控制端都通电时，电流才会通过。A和B在前，C在后。" />
+			<Property name="TraditionalChinese" value="只有三個控制端都通電時，電流才會通過。A和B在前，C在後。" />
+			<Property name="TencentChinese" value="只有三个控制端都通电时，电流才会通过。A和B在前，C在后。" />
+			<Property name="Korean" value="세 제어 단자에 모두 전력이 공급될 때만 전류가 흐릅니다. A와 B는 앞, C는 뒤에 있습니다." />
+			<Property name="Japanese" value="3つの制御端子すべてに電力が供給されているときだけ電流が流れる。AとBは前、Cは後ろにある。" />
+			<Property name="USEnglish" value="Power flows only when all three controls are powered. A and B are at the front, C at the back." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET4_NAME" />
+			<Property name="English" value="4-INPUT AND BLOCK" />
+			<Property name="French" value="BLOC ET À 4 ENTRÉES" />
+			<Property name="Italian" value="BLOCCO AND A 4 INGRESSI" />
+			<Property name="German" value="UND-BLOCK MIT 4 EINGÄNGEN" />
+			<Property name="Spanish" value="BLOQUE Y DE 4 ENTRADAS" />
+			<Property name="Russian" value="БЛОК И НА 4 ВХОДА" />
+			<Property name="Polish" value="BLOK I Z 4 WEJŚCIAMI" />
+			<Property name="Dutch" value="EN-BLOK MET 4 INGANGEN" />
+			<Property name="Portuguese" value="BLOCO E DE 4 ENTRADAS" />
+			<Property name="LatinAmericanSpanish" value="BLOQUE Y DE 4 ENTRADAS" />
+			<Property name="BrazilianPortuguese" value="BLOCO E DE 4 ENTRADAS" />
+			<Property name="SimplifiedChinese" value="四输入与门模块" />
+			<Property name="TraditionalChinese" value="四輸入及閘模組" />
+			<Property name="TencentChinese" value="四输入与门模块" />
+			<Property name="Korean" value="4입력 AND 블록" />
+			<Property name="Japanese" value="4入力ANDブロック" />
+			<Property name="USEnglish" value="4-INPUT AND BLOCK" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET4_NAME_L" />
+			<Property name="English" value="4-Input AND Block" />
+			<Property name="French" value="Bloc ET à 4 entrées" />
+			<Property name="Italian" value="Blocco AND a 4 ingressi" />
+			<Property name="German" value="UND-Block mit 4 Eingängen" />
+			<Property name="Spanish" value="Bloque Y de 4 entradas" />
+			<Property name="Russian" value="Блок И на 4 входа" />
+			<Property name="Polish" value="Blok I z 4 wejściami" />
+			<Property name="Dutch" value="EN-blok met 4 ingangen" />
+			<Property name="Portuguese" value="Bloco E de 4 entradas" />
+			<Property name="LatinAmericanSpanish" value="Bloque Y de 4 entradas" />
+			<Property name="BrazilianPortuguese" value="Bloco E de 4 entradas" />
+			<Property name="SimplifiedChinese" value="四输入与门模块" />
+			<Property name="TraditionalChinese" value="四輸入及閘模組" />
+			<Property name="TencentChinese" value="四输入与门模块" />
+			<Property name="Korean" value="4입력 AND 블록" />
+			<Property name="Japanese" value="4入力ANDブロック" />
+			<Property name="USEnglish" value="4-Input AND Block" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_ET4_DESC" />
+			<Property name="English" value="Power flows only when all four controls are powered. A and B are at the front, C and D at the back." />
+			<Property name="French" value="Le courant passe seulement si les quatre commandes sont alimentées. A et B sont devant, C et D derrière." />
+			<Property name="Italian" value="La corrente passa solo se tutti e quattro i comandi sono alimentati. A e B sono davanti, C e D dietro." />
+			<Property name="German" value="Strom fließt nur, wenn alle vier Steuereingänge mit Strom versorgt sind. A und B sind vorne, C und D hinten." />
+			<Property name="Spanish" value="La corriente pasa solo si los cuatro controles reciben energía. A y B están delante, C y D detrás." />
+			<Property name="Russian" value="Ток проходит, только если питание подано на все четыре управляющих входа. A и B спереди, C и D сзади." />
+			<Property name="Polish" value="Prąd płynie tylko wtedy, gdy wszystkie cztery wejścia sterujące są zasilane. A i B są z przodu, C i D z tyłu." />
+			<Property name="Dutch" value="Er loopt alleen stroom als alle vier de stuuringangen stroom krijgen. A en B zitten voor, C en D achter." />
+			<Property name="Portuguese" value="A corrente passa apenas se os quatro comandos tiverem energia. A e B estão à frente, C e D atrás." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa solo si los cuatro controles reciben energía. A y B están delante, C y D detrás." />
+			<Property name="BrazilianPortuguese" value="A corrente passa somente se os quatro comandos estiverem energizados. A e B ficam na frente, C e D atrás." />
+			<Property name="SimplifiedChinese" value="只有四个控制端都通电时，电流才会通过。A和B在前，C和D在后。" />
+			<Property name="TraditionalChinese" value="只有四個控制端都通電時，電流才會通過。A和B在前，C和D在後。" />
+			<Property name="TencentChinese" value="只有四个控制端都通电时，电流才会通过。A和B在前，C和D在后。" />
+			<Property name="Korean" value="네 제어 단자에 모두 전력이 공급될 때만 전류가 흐릅니다. A와 B는 앞, C와 D는 뒤에 있습니다." />
+			<Property name="Japanese" value="4つの制御端子すべてに電力が供給されているときだけ電流が流れる。AとBは前、CとDは後ろにある。" />
+			<Property name="USEnglish" value="Power flows only when all four controls are powered. A and B are at the front, C and D at the back." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_NONOU4_NAME" />
+			<Property name="English" value="4-INPUT NOR BLOCK" />
+			<Property name="French" value="BLOC NON-OU À 4 ENTRÉES" />
+			<Property name="Italian" value="BLOCCO NOR A 4 INGRESSI" />
+			<Property name="German" value="NICHT-ODER-BLOCK MIT 4 EINGÄNGEN" />
+			<Property name="Spanish" value="BLOQUE NO-O DE 4 ENTRADAS" />
+			<Property name="Russian" value="БЛОК ИЛИ-НЕ НА 4 ВХОДА" />
+			<Property name="Polish" value="BLOK LUB-NIE Z 4 WEJŚCIAMI" />
+			<Property name="Dutch" value="NOF-BLOK MET 4 INGANGEN" />
+			<Property name="Portuguese" value="BLOCO NÃO-OU DE 4 ENTRADAS" />
+			<Property name="LatinAmericanSpanish" value="BLOQUE NO-O DE 4 ENTRADAS" />
+			<Property name="BrazilianPortuguese" value="BLOCO NÃO-OU DE 4 ENTRADAS" />
+			<Property name="SimplifiedChinese" value="四输入或非门模块" />
+			<Property name="TraditionalChinese" value="四輸入反或閘模組" />
+			<Property name="TencentChinese" value="四输入或非门模块" />
+			<Property name="Korean" value="4입력 NOR 블록" />
+			<Property name="Japanese" value="4入力NORブロック" />
+			<Property name="USEnglish" value="4-INPUT NOR BLOCK" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_NONOU4_NAME_L" />
+			<Property name="English" value="4-Input NOR Block" />
+			<Property name="French" value="Bloc NON-OU à 4 entrées" />
+			<Property name="Italian" value="Blocco NOR a 4 ingressi" />
+			<Property name="German" value="NICHT-ODER-Block mit 4 Eingängen" />
+			<Property name="Spanish" value="Bloque NO-O de 4 entradas" />
+			<Property name="Russian" value="Блок ИЛИ-НЕ на 4 входа" />
+			<Property name="Polish" value="Blok LUB-NIE z 4 wejściami" />
+			<Property name="Dutch" value="NOF-blok met 4 ingangen" />
+			<Property name="Portuguese" value="Bloco NÃO-OU de 4 entradas" />
+			<Property name="LatinAmericanSpanish" value="Bloque NO-O de 4 entradas" />
+			<Property name="BrazilianPortuguese" value="Bloco NÃO-OU de 4 entradas" />
+			<Property name="SimplifiedChinese" value="四输入或非门模块" />
+			<Property name="TraditionalChinese" value="四輸入反或閘模組" />
+			<Property name="TencentChinese" value="四输入或非门模块" />
+			<Property name="Korean" value="4입력 NOR 블록" />
+			<Property name="Japanese" value="4入力NORブロック" />
+			<Property name="USEnglish" value="4-Input NOR Block" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_NONOU4_DESC" />
+			<Property name="English" value="Power flows only when no control is powered. An unconnected socket does not count, so this block also works with 3 inputs." />
+			<Property name="French" value="Le courant passe seulement si aucune commande n'est alimentée. Une prise non branchée ne compte pas : le bloc sert donc aussi pour 3 entrées." />
+			<Property name="Italian" value="La corrente passa solo se nessun comando è alimentato. Una presa non collegata non conta: il blocco funziona quindi anche con 3 ingressi." />
+			<Property name="German" value="Strom fließt nur, wenn kein Steuereingang mit Strom versorgt ist. Ein nicht verbundener Anschluss zählt nicht, der Block eignet sich also auch für 3 Eingänge." />
+			<Property name="Spanish" value="La corriente pasa solo si ningún control recibe energía. Una toma sin conectar no cuenta, así que el bloque también sirve para 3 entradas." />
+			<Property name="Russian" value="Ток проходит, только если питание не подано ни на один управляющий вход. Неподключённый разъём не учитывается, поэтому блок подходит и для 3 входов." />
+			<Property name="Polish" value="Prąd płynie tylko wtedy, gdy żadne wejście sterujące nie jest zasilane. Niepodłączone gniazdo się nie liczy, więc blok działa też z 3 wejściami." />
+			<Property name="Dutch" value="Er loopt alleen stroom als geen enkele stuuringang stroom krijgt. Een niet-aangesloten ingang telt niet mee, dus het blok werkt ook met 3 ingangen." />
+			<Property name="Portuguese" value="A corrente passa apenas se nenhum comando tiver energia. Uma tomada não ligada não conta, por isso o bloco também serve para 3 entradas." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa solo si ningún control recibe energía. Una toma sin conectar no cuenta, así que el bloque también sirve para 3 entradas." />
+			<Property name="BrazilianPortuguese" value="A corrente passa somente se nenhum comando estiver energizado. Uma tomada desconectada não conta, então o bloco também serve para 3 entradas." />
+			<Property name="SimplifiedChinese" value="只有所有控制端都未通电时，电流才会通过。未连接的插口不计入，因此也可用于三个输入。" />
+			<Property name="TraditionalChinese" value="只有所有控制端都未通電時，電流才會通過。未連接的插座不計入，因此也可用於三個輸入。" />
+			<Property name="TencentChinese" value="只有所有控制端都未通电时，电流才会通过。未连接的插口不计入，因此也可用于三个输入。" />
+			<Property name="Korean" value="어느 제어 단자에도 전력이 공급되지 않을 때만 전류가 흐릅니다. 연결하지 않은 단자는 무시되므로 3입력으로도 사용할 수 있습니다." />
+			<Property name="Japanese" value="どの制御端子にも電力が供給されていないときだけ電流が流れる。未接続の端子は無視されるため、3入力でも使える。" />
+			<Property name="USEnglish" value="Power flows only when no control is powered. An unconnected socket does not count, so this block also works with 3 inputs." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_PRESENCE_NAME" />
+			<Property name="English" value="PRESENCE SENSOR" />
+			<Property name="French" value="CAPTEUR DE PRÉSENCE" />
+			<Property name="Italian" value="SENSORE DI PRESENZA" />
+			<Property name="German" value="ANWESENHEITSSENSOR" />
+			<Property name="Spanish" value="SENSOR DE PRESENCIA" />
+			<Property name="Russian" value="ДАТЧИК ПРИСУТСТВИЯ" />
+			<Property name="Polish" value="CZUJNIK OBECNOŚCI" />
+			<Property name="Dutch" value="AANWEZIGHEIDSSENSOR" />
+			<Property name="Portuguese" value="SENSOR DE PRESENÇA" />
+			<Property name="LatinAmericanSpanish" value="SENSOR DE PRESENCIA" />
+			<Property name="BrazilianPortuguese" value="SENSOR DE PRESENÇA" />
+			<Property name="SimplifiedChinese" value="存在传感器" />
+			<Property name="TraditionalChinese" value="存在感測器" />
+			<Property name="TencentChinese" value="存在传感器" />
+			<Property name="Korean" value="접근 감지 센서" />
+			<Property name="Japanese" value="人感センサー" />
+			<Property name="USEnglish" value="PRESENCE SENSOR" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_PRESENCE_NAME_L" />
+			<Property name="English" value="Presence Sensor" />
+			<Property name="French" value="Capteur de présence" />
+			<Property name="Italian" value="Sensore di presenza" />
+			<Property name="German" value="Anwesenheitssensor" />
+			<Property name="Spanish" value="Sensor de presencia" />
+			<Property name="Russian" value="Датчик присутствия" />
+			<Property name="Polish" value="Czujnik obecności" />
+			<Property name="Dutch" value="Aanwezigheidssensor" />
+			<Property name="Portuguese" value="Sensor de presença" />
+			<Property name="LatinAmericanSpanish" value="Sensor de presencia" />
+			<Property name="BrazilianPortuguese" value="Sensor de presença" />
+			<Property name="SimplifiedChinese" value="存在传感器" />
+			<Property name="TraditionalChinese" value="存在感測器" />
+			<Property name="TencentChinese" value="存在传感器" />
+			<Property name="Korean" value="접근 감지 센서" />
+			<Property name="Japanese" value="人感センサー" />
+			<Property name="USEnglish" value="Presence Sensor" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_PRESENCE_DESC" />
+			<Property name="English" value="Power flows when a player on foot is nearby. Default range: 15 metres." />
+			<Property name="French" value="Le courant passe quand un joueur à pied est proche. Portée de base : 15 mètres." />
+			<Property name="Italian" value="La corrente passa quando un giocatore a piedi è vicino. Portata predefinita: 15 metri." />
+			<Property name="German" value="Strom fließt, wenn ein Spieler zu Fuß in der Nähe ist. Standardreichweite: 15 Meter." />
+			<Property name="Spanish" value="La corriente pasa cuando hay un jugador a pie cerca. Alcance predeterminado: 15 metros." />
+			<Property name="Russian" value="Ток проходит, когда рядом находится игрок пешком. Дальность по умолчанию: 15 метров." />
+			<Property name="Polish" value="Prąd płynie, gdy w pobliżu znajduje się gracz pieszo. Domyślny zasięg: 15 metrów." />
+			<Property name="Dutch" value="Er loopt stroom als een speler te voet in de buurt is. Standaardbereik: 15 meter." />
+			<Property name="Portuguese" value="A corrente passa quando há um jogador a pé por perto. Alcance predefinido: 15 metros." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa cuando hay un jugador a pie cerca. Alcance predeterminado: 15 metros." />
+			<Property name="BrazilianPortuguese" value="A corrente passa quando há um jogador a pé por perto. Alcance padrão: 15 metros." />
+			<Property name="SimplifiedChinese" value="有步行的玩家在附近时，电流通过。默认范围：15米。" />
+			<Property name="TraditionalChinese" value="有步行的玩家在附近時，電流通過。預設範圍：15公尺。" />
+			<Property name="TencentChinese" value="有步行的玩家在附近时，电流通过。默认范围：15米。" />
+			<Property name="Korean" value="걸어 다니는 플레이어가 가까이 있으면 전류가 흐릅니다. 기본 범위: 15미터." />
+			<Property name="Japanese" value="徒歩のプレイヤーが近くにいると電流が流れる。初期設定の範囲：15メートル。" />
+			<Property name="USEnglish" value="Power flows when a player on foot is nearby. Default range: 15 meters." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_JOUR_NAME" />
+			<Property name="English" value="DAYLIGHT SENSOR" />
+			<Property name="French" value="CAPTEUR DE JOUR" />
+			<Property name="Italian" value="SENSORE DI LUCE DIURNA" />
+			<Property name="German" value="TAGESLICHTSENSOR" />
+			<Property name="Spanish" value="SENSOR DE LUZ DEL DÍA" />
+			<Property name="Russian" value="ДАТЧИК ДНЕВНОГО СВЕТА" />
+			<Property name="Polish" value="CZUJNIK ŚWIATŁA DZIENNEGO" />
+			<Property name="Dutch" value="DAGLICHTSENSOR" />
+			<Property name="Portuguese" value="SENSOR DE LUZ DO DIA" />
+			<Property name="LatinAmericanSpanish" value="SENSOR DE LUZ DEL DÍA" />
+			<Property name="BrazilianPortuguese" value="SENSOR DE LUZ DO DIA" />
+			<Property name="SimplifiedChinese" value="日光传感器" />
+			<Property name="TraditionalChinese" value="日光感測器" />
+			<Property name="TencentChinese" value="日光传感器" />
+			<Property name="Korean" value="주간 센서" />
+			<Property name="Japanese" value="日光センサー" />
+			<Property name="USEnglish" value="DAYLIGHT SENSOR" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_JOUR_NAME_L" />
+			<Property name="English" value="Daylight Sensor" />
+			<Property name="French" value="Capteur de jour" />
+			<Property name="Italian" value="Sensore di luce diurna" />
+			<Property name="German" value="Tageslichtsensor" />
+			<Property name="Spanish" value="Sensor de luz del día" />
+			<Property name="Russian" value="Датчик дневного света" />
+			<Property name="Polish" value="Czujnik światła dziennego" />
+			<Property name="Dutch" value="Daglichtsensor" />
+			<Property name="Portuguese" value="Sensor de luz do dia" />
+			<Property name="LatinAmericanSpanish" value="Sensor de luz del día" />
+			<Property name="BrazilianPortuguese" value="Sensor de luz do dia" />
+			<Property name="SimplifiedChinese" value="日光传感器" />
+			<Property name="TraditionalChinese" value="日光感測器" />
+			<Property name="TencentChinese" value="日光传感器" />
+			<Property name="Korean" value="주간 센서" />
+			<Property name="Japanese" value="日光センサー" />
+			<Property name="USEnglish" value="Daylight Sensor" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_JOUR_DESC" />
+			<Property name="English" value="Supplies a weak current during the day. Connect it to a control. For night, connect it to the control of a Power Inverter." />
+			<Property name="French" value="Fournit un faible courant pendant la journée. À brancher sur une commande. Pour la nuit, branchez-le sur la commande d'un Onduleur." />
+			<Property name="Italian" value="Fornisce una corrente debole durante il giorno. Collegalo a un comando. Per la notte, collegalo al comando di un Invertitore di energia." />
+			<Property name="German" value="Liefert tagsüber einen schwachen Strom. Mit einem Steuereingang verbinden. Für die Nacht mit dem Steuereingang eines Energieumkehrers verbinden." />
+			<Property name="Spanish" value="Proporciona una corriente débil durante el día. Conéctalo a un control. Para la noche, conéctalo al control de un Inversor de energía." />
+			<Property name="Russian" value="Даёт слабый ток в течение дня. Подключите его к управляющему входу. Для ночи подключите его к управляющему входу устройства «Энергетический инвертор»." />
+			<Property name="Polish" value="Dostarcza słaby prąd w ciągu dnia. Podłącz go do wejścia sterującego. Na noc podłącz go do wejścia sterującego urządzenia Przetwornik mocy." />
+			<Property name="Dutch" value="Levert overdag een zwakke stroom. Sluit hem aan op een stuuringang. Sluit hem voor de nacht aan op de stuuringang van een Energie-inverteerder." />
+			<Property name="Portuguese" value="Fornece uma corrente fraca durante o dia. Liga-o a um comando. Para a noite, liga-o ao comando de um Inversor de Energia." />
+			<Property name="LatinAmericanSpanish" value="Proporciona una corriente débil durante el día. Conéctalo a un control. Para la noche, conéctalo al control de un Inversor de energía." />
+			<Property name="BrazilianPortuguese" value="Fornece uma corrente fraca durante o dia. Conecte-o a um comando. Para a noite, conecte-o ao comando de um Inversor de energia." />
+			<Property name="SimplifiedChinese" value="白天提供微弱电流。请连接到控制端。如需夜间生效，请连接到能量逆变器的控制端。" />
+			<Property name="TraditionalChinese" value="白天提供微弱電流。請連接到控制端。若要在夜間生效，請連接到電流轉換器的控制端。" />
+			<Property name="TencentChinese" value="白天提供微弱电流。请连接到控制端。如需夜间生效，请连接到能量逆变器的控制端。" />
+			<Property name="Korean" value="낮 동안 약한 전류를 공급합니다. 제어 단자에 연결하세요. 밤에 작동하게 하려면 동력 인버터의 제어 단자에 연결하세요." />
+			<Property name="Japanese" value="日中に弱い電流を供給する。制御端子に接続する。夜に作動させるには、電力変換器の制御端子に接続する。" />
+			<Property name="USEnglish" value="Supplies a weak current during the day. Connect it to a control. For night, connect it to the control of a Power Inverter." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_TEMPETE_NAME" />
+			<Property name="English" value="STORM SENSOR" />
+			<Property name="French" value="CAPTEUR DE TEMPÊTE" />
+			<Property name="Italian" value="SENSORE DI TEMPESTA" />
+			<Property name="German" value="STURMSENSOR" />
+			<Property name="Spanish" value="SENSOR DE TORMENTA" />
+			<Property name="Russian" value="ДАТЧИК БУРИ" />
+			<Property name="Polish" value="CZUJNIK BURZY" />
+			<Property name="Dutch" value="STORMSENSOR" />
+			<Property name="Portuguese" value="SENSOR DE TEMPESTADE" />
+			<Property name="LatinAmericanSpanish" value="SENSOR DE TORMENTA" />
+			<Property name="BrazilianPortuguese" value="SENSOR DE TEMPESTADE" />
+			<Property name="SimplifiedChinese" value="风暴传感器" />
+			<Property name="TraditionalChinese" value="風暴感測器" />
+			<Property name="TencentChinese" value="风暴传感器" />
+			<Property name="Korean" value="폭풍 센서" />
+			<Property name="Japanese" value="嵐センサー" />
+			<Property name="USEnglish" value="STORM SENSOR" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_TEMPETE_NAME_L" />
+			<Property name="English" value="Storm Sensor" />
+			<Property name="French" value="Capteur de tempête" />
+			<Property name="Italian" value="Sensore di tempesta" />
+			<Property name="German" value="Sturmsensor" />
+			<Property name="Spanish" value="Sensor de tormenta" />
+			<Property name="Russian" value="Датчик бури" />
+			<Property name="Polish" value="Czujnik burzy" />
+			<Property name="Dutch" value="Stormsensor" />
+			<Property name="Portuguese" value="Sensor de tempestade" />
+			<Property name="LatinAmericanSpanish" value="Sensor de tormenta" />
+			<Property name="BrazilianPortuguese" value="Sensor de tempestade" />
+			<Property name="SimplifiedChinese" value="风暴传感器" />
+			<Property name="TraditionalChinese" value="風暴感測器" />
+			<Property name="TencentChinese" value="风暴传感器" />
+			<Property name="Korean" value="폭풍 센서" />
+			<Property name="Japanese" value="嵐センサー" />
+			<Property name="USEnglish" value="Storm Sensor" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_TEMPETE_DESC" />
+			<Property name="English" value="Power flows during storms." />
+			<Property name="French" value="Le courant passe pendant les tempêtes." />
+			<Property name="Italian" value="La corrente passa durante le tempeste." />
+			<Property name="German" value="Strom fließt während eines Sturms." />
+			<Property name="Spanish" value="La corriente pasa durante las tormentas." />
+			<Property name="Russian" value="Ток проходит во время бури." />
+			<Property name="Polish" value="Prąd płynie podczas burz." />
+			<Property name="Dutch" value="Er loopt stroom tijdens stormen." />
+			<Property name="Portuguese" value="A corrente passa durante as tempestades." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa durante las tormentas." />
+			<Property name="BrazilianPortuguese" value="A corrente passa durante as tempestades." />
+			<Property name="SimplifiedChinese" value="风暴期间电流通过。" />
+			<Property name="TraditionalChinese" value="風暴期間電流通過。" />
+			<Property name="TencentChinese" value="风暴期间电流通过。" />
+			<Property name="Korean" value="폭풍이 부는 동안 전류가 흐릅니다." />
+			<Property name="Japanese" value="嵐の間、電流が流れる。" />
+			<Property name="USEnglish" value="Power flows during storms." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_CLIGNO_NAME" />
+			<Property name="English" value="BLINKER" />
+			<Property name="French" value="CLIGNOTANT" />
+			<Property name="Italian" value="LAMPEGGIATORE" />
+			<Property name="German" value="BLINKER" />
+			<Property name="Spanish" value="INTERMITENTE" />
+			<Property name="Russian" value="МИГАЛКА" />
+			<Property name="Polish" value="MIGACZ" />
+			<Property name="Dutch" value="KNIPPERSCHAKELAAR" />
+			<Property name="Portuguese" value="INTERMITENTE" />
+			<Property name="LatinAmericanSpanish" value="INTERMITENTE" />
+			<Property name="BrazilianPortuguese" value="PISCA-PISCA" />
+			<Property name="SimplifiedChinese" value="闪烁器" />
+			<Property name="TraditionalChinese" value="閃爍器" />
+			<Property name="TencentChinese" value="闪烁器" />
+			<Property name="Korean" value="점멸기" />
+			<Property name="Japanese" value="点滅器" />
+			<Property name="USEnglish" value="BLINKER" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_CLIGNO_NAME_L" />
+			<Property name="English" value="Blinker" />
+			<Property name="French" value="Clignotant" />
+			<Property name="Italian" value="Lampeggiatore" />
+			<Property name="German" value="Blinker" />
+			<Property name="Spanish" value="Intermitente" />
+			<Property name="Russian" value="Мигалка" />
+			<Property name="Polish" value="Migacz" />
+			<Property name="Dutch" value="Knipperschakelaar" />
+			<Property name="Portuguese" value="Intermitente" />
+			<Property name="LatinAmericanSpanish" value="Intermitente" />
+			<Property name="BrazilianPortuguese" value="Pisca-pisca" />
+			<Property name="SimplifiedChinese" value="闪烁器" />
+			<Property name="TraditionalChinese" value="閃爍器" />
+			<Property name="TencentChinese" value="闪烁器" />
+			<Property name="Korean" value="점멸기" />
+			<Property name="Japanese" value="点滅器" />
+			<Property name="USEnglish" value="Blinker" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_CLIGNO_DESC" />
+			<Property name="English" value="Turns the power on for one second, then off for one second." />
+			<Property name="French" value="Laisse passer puis coupe le courant, une seconde sur deux." />
+			<Property name="Italian" value="Fa passare la corrente per un secondo, poi la interrompe per un secondo." />
+			<Property name="German" value="Lässt den Strom eine Sekunde lang fließen und unterbricht ihn dann eine Sekunde lang." />
+			<Property name="Spanish" value="Deja pasar la corriente un segundo y luego la corta otro segundo." />
+			<Property name="Russian" value="Пропускает ток одну секунду, затем отключает его на одну секунду." />
+			<Property name="Polish" value="Przepuszcza prąd przez sekundę, a potem odcina go na sekundę." />
+			<Property name="Dutch" value="Laat de stroom één seconde door en onderbreekt die daarna één seconde." />
+			<Property name="Portuguese" value="Deixa passar a corrente durante um segundo e corta-a durante o segundo seguinte." />
+			<Property name="LatinAmericanSpanish" value="Deja pasar la corriente un segundo y luego la corta otro segundo." />
+			<Property name="BrazilianPortuguese" value="Deixa a corrente passar por um segundo e a corta no segundo seguinte." />
+			<Property name="SimplifiedChinese" value="接通电流一秒，然后切断一秒，如此循环。" />
+			<Property name="TraditionalChinese" value="接通電流一秒，然後切斷一秒，如此循環。" />
+			<Property name="TencentChinese" value="接通电流一秒，然后切断一秒，如此循环。" />
+			<Property name="Korean" value="1초 동안 전류를 흘려보낸 뒤 1초 동안 차단합니다." />
+			<Property name="Japanese" value="1秒間電流を流し、次の1秒間は遮断する。" />
+			<Property name="USEnglish" value="Turns the power on for one second, then off for one second." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_MINUT_NAME" />
+			<Property name="English" value="TIMER BUTTON" />
+			<Property name="French" value="BOUTON À MINUTERIE" />
+			<Property name="Italian" value="PULSANTE A TEMPO" />
+			<Property name="German" value="KNOPF MIT ZEITSCHALTUNG" />
+			<Property name="Spanish" value="BOTÓN CON TEMPORIZADOR" />
+			<Property name="Russian" value="КНОПКА С ТАЙМЕРОМ" />
+			<Property name="Polish" value="PRZYCISK CZASOWY" />
+			<Property name="Dutch" value="TIMERKNOP" />
+			<Property name="Portuguese" value="BOTÃO COM TEMPORIZADOR" />
+			<Property name="LatinAmericanSpanish" value="BOTÓN CON TEMPORIZADOR" />
+			<Property name="BrazilianPortuguese" value="BOTÃO COM TEMPORIZADOR" />
+			<Property name="SimplifiedChinese" value="定时按钮" />
+			<Property name="TraditionalChinese" value="定時按鈕" />
+			<Property name="TencentChinese" value="定时按钮" />
+			<Property name="Korean" value="타이머 버튼" />
+			<Property name="Japanese" value="タイマーボタン" />
+			<Property name="USEnglish" value="TIMER BUTTON" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_MINUT_NAME_L" />
+			<Property name="English" value="Timer Button" />
+			<Property name="French" value="Bouton à minuterie" />
+			<Property name="Italian" value="Pulsante a tempo" />
+			<Property name="German" value="Knopf mit Zeitschaltung" />
+			<Property name="Spanish" value="Botón con temporizador" />
+			<Property name="Russian" value="Кнопка с таймером" />
+			<Property name="Polish" value="Przycisk czasowy" />
+			<Property name="Dutch" value="Timerknop" />
+			<Property name="Portuguese" value="Botão com temporizador" />
+			<Property name="LatinAmericanSpanish" value="Botón con temporizador" />
+			<Property name="BrazilianPortuguese" value="Botão com temporizador" />
+			<Property name="SimplifiedChinese" value="定时按钮" />
+			<Property name="TraditionalChinese" value="定時按鈕" />
+			<Property name="TencentChinese" value="定时按钮" />
+			<Property name="Korean" value="타이머 버튼" />
+			<Property name="Japanese" value="タイマーボタン" />
+			<Property name="USEnglish" value="Timer Button" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_MINUT_DESC" />
+			<Property name="English" value="One press lets the power flow for a while. Default time: 30 seconds." />
+			<Property name="French" value="Une pression laisse passer le courant un moment. Durée de base : 30 secondes." />
+			<Property name="Italian" value="Una pressione fa passare la corrente per un po'. Durata predefinita: 30 secondi." />
+			<Property name="German" value="Ein Druck lässt den Strom eine Weile fließen. Standarddauer: 30 Sekunden." />
+			<Property name="Spanish" value="Una pulsación deja pasar la corriente durante un rato. Duración predeterminada: 30 segundos." />
+			<Property name="Russian" value="Одно нажатие пропускает ток на некоторое время. По умолчанию: 30 секунд." />
+			<Property name="Polish" value="Jedno naciśnięcie przepuszcza prąd przez pewien czas. Domyślnie: 30 sekund." />
+			<Property name="Dutch" value="Eén druk laat de stroom een tijdje door. Standaardduur: 30 seconden." />
+			<Property name="Portuguese" value="Uma pressão deixa passar a corrente durante algum tempo. Duração predefinida: 30 segundos." />
+			<Property name="LatinAmericanSpanish" value="Una pulsación deja pasar la corriente durante un rato. Duración predeterminada: 30 segundos." />
+			<Property name="BrazilianPortuguese" value="Um toque deixa a corrente passar por um tempo. Duração padrão: 30 segundos." />
+			<Property name="SimplifiedChinese" value="按一下，电流会通过一段时间。默认时长：30秒。" />
+			<Property name="TraditionalChinese" value="按一下，電流會通過一段時間。預設時間：30秒。" />
+			<Property name="TencentChinese" value="按一下，电流会通过一段时间。默认时长：30秒。" />
+			<Property name="Korean" value="한 번 누르면 일정 시간 동안 전류가 흐릅니다. 기본 시간: 30초." />
+			<Property name="Japanese" value="一度押すと、しばらくの間電流が流れる。初期設定の時間：30秒。" />
+			<Property name="USEnglish" value="One press lets the power flow for a while. Default time: 30 seconds." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_PORTE_NAME" />
+			<Property name="English" value="AUTOMATIC DOOR SENSOR" />
+			<Property name="French" value="CAPTEUR DE PORTE AUTOMATIQUE" />
+			<Property name="Italian" value="SENSORE PER PORTA AUTOMATICA" />
+			<Property name="German" value="SENSOR FÜR AUTOMATISCHE TÜR" />
+			<Property name="Spanish" value="SENSOR DE PUERTA AUTOMÁTICA" />
+			<Property name="Russian" value="ДАТЧИК АВТОМАТИЧЕСКОЙ ДВЕРИ" />
+			<Property name="Polish" value="CZUJNIK DRZWI AUTOMATYCZNYCH" />
+			<Property name="Dutch" value="SENSOR VOOR AUTOMATISCHE DEUR" />
+			<Property name="Portuguese" value="SENSOR DE PORTA AUTOMÁTICA" />
+			<Property name="LatinAmericanSpanish" value="SENSOR DE PUERTA AUTOMÁTICA" />
+			<Property name="BrazilianPortuguese" value="SENSOR DE PORTA AUTOMÁTICA" />
+			<Property name="SimplifiedChinese" value="自动门传感器" />
+			<Property name="TraditionalChinese" value="自動門感測器" />
+			<Property name="TencentChinese" value="自动门传感器" />
+			<Property name="Korean" value="자동문 센서" />
+			<Property name="Japanese" value="自動ドアセンサー" />
+			<Property name="USEnglish" value="AUTOMATIC DOOR SENSOR" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_PORTE_NAME_L" />
+			<Property name="English" value="Automatic Door Sensor" />
+			<Property name="French" value="Capteur de porte automatique" />
+			<Property name="Italian" value="Sensore per porta automatica" />
+			<Property name="German" value="Sensor für automatische Tür" />
+			<Property name="Spanish" value="Sensor de puerta automática" />
+			<Property name="Russian" value="Датчик автоматической двери" />
+			<Property name="Polish" value="Czujnik drzwi automatycznych" />
+			<Property name="Dutch" value="Sensor voor automatische deur" />
+			<Property name="Portuguese" value="Sensor de porta automática" />
+			<Property name="LatinAmericanSpanish" value="Sensor de puerta automática" />
+			<Property name="BrazilianPortuguese" value="Sensor de porta automática" />
+			<Property name="SimplifiedChinese" value="自动门传感器" />
+			<Property name="TraditionalChinese" value="自動門感測器" />
+			<Property name="TencentChinese" value="自动门传感器" />
+			<Property name="Korean" value="자동문 센서" />
+			<Property name="Japanese" value="自動ドアセンサー" />
+			<Property name="USEnglish" value="Automatic Door Sensor" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_PORTE_DESC" />
+			<Property name="English" value="Power flows when nobody is there, and is cut when a player on foot is within 3 metres, on either side of the door. Place it near the ground, right against the door, then wire it to the door." />
+			<Property name="French" value="Le courant passe quand personne n'est là, et se coupe quand un joueur à pied est à moins de 3 mètres, des deux côtés de la porte. À poser près du sol, tout contre la porte, puis à relier à celle-ci." />
+			<Property name="Italian" value="La corrente passa quando non c'è nessuno e si interrompe quando un giocatore a piedi è a meno di 3 metri, da entrambi i lati della porta. Posizionalo vicino a terra, contro la porta, poi collegalo alla porta." />
+			<Property name="German" value="Strom fließt, wenn niemand da ist, und wird unterbrochen, wenn ein Spieler zu Fuß auf einer der beiden Türseiten näher als 3 Meter ist. Bodennah direkt an der Tür platzieren und dann mit ihr verbinden." />
+			<Property name="Spanish" value="La corriente pasa cuando no hay nadie y se corta cuando un jugador a pie está a menos de 3 metros, a cualquier lado de la puerta. Colócalo cerca del suelo, pegado a la puerta, y luego conéctalo a ella." />
+			<Property name="Russian" value="Ток проходит, когда рядом никого нет, и отключается, когда игрок пешком ближе 3 метров с любой стороны двери. Установите датчик у пола вплотную к двери, затем соедините его с дверью." />
+			<Property name="Polish" value="Prąd płynie, gdy nikogo nie ma, i zostaje odcięty, gdy gracz pieszo jest bliżej niż 3 metry, po dowolnej stronie drzwi. Umieść go nisko, tuż przy drzwiach, a potem połącz z drzwiami." />
+			<Property name="Dutch" value="Er loopt stroom als er niemand is, en de stroom wordt onderbroken als een speler te voet binnen 3 meter is, aan welke kant van de deur ook. Plaats hem laag, vlak tegen de deur, en verbind hem dan met de deur." />
+			<Property name="Portuguese" value="A corrente passa quando não está ninguém e é cortada quando um jogador a pé está a menos de 3 metros, de qualquer lado da porta. Coloca-o perto do chão, encostado à porta, e depois liga-o à porta." />
+			<Property name="LatinAmericanSpanish" value="La corriente pasa cuando no hay nadie y se corta cuando un jugador a pie está a menos de 3 metros, a cualquier lado de la puerta. Colócalo cerca del suelo, pegado a la puerta, y luego conéctalo a ella." />
+			<Property name="BrazilianPortuguese" value="A corrente passa quando não há ninguém e é cortada quando um jogador a pé está a menos de 3 metros, de qualquer lado da porta. Coloque-o perto do chão, encostado na porta, e depois conecte-o a ela." />
+			<Property name="SimplifiedChinese" value="附近无人时电流通过，步行的玩家从门的任意一侧进入3米以内时电流切断。请贴着门安装在靠近地面处，然后与门连接。" />
+			<Property name="TraditionalChinese" value="附近無人時電流通過，步行的玩家從門的任一側進入3公尺以內時電流切斷。請緊貼著門安裝在靠近地面處，然後與門連接。" />
+			<Property name="TencentChinese" value="附近无人时电流通过，步行的玩家从门的任意一侧进入3米以内时电流切断。请贴着门安装在靠近地面处，然后与门连接。" />
+			<Property name="Korean" value="아무도 없을 때 전류가 흐르고, 걸어 다니는 플레이어가 문의 어느 쪽에서든 3미터 이내로 오면 차단됩니다. 바닥 가까이 문에 바짝 붙여 설치한 다음 문에 연결하세요." />
+			<Property name="Japanese" value="誰もいないときは電流が流れ、徒歩のプレイヤーがドアのどちら側からでも3メートル以内に入ると遮断される。床の近く、ドアのすぐ横に設置し、ドアに接続する。" />
+			<Property name="USEnglish" value="Power flows when nobody is there, and is cut when a player on foot is within 3 meters, on either side of the door. Place it near the ground, right against the door, then wire it to the door." />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_GENE_NAME" />
+			<Property name="English" value="INFINITE GENERATOR" />
+			<Property name="French" value="GÉNÉRATEUR INFINI" />
+			<Property name="Italian" value="GENERATORE INFINITO" />
+			<Property name="German" value="UNENDLICHER GENERATOR" />
+			<Property name="Spanish" value="GENERADOR INFINITO" />
+			<Property name="Russian" value="БЕСКОНЕЧНЫЙ ГЕНЕРАТОР" />
+			<Property name="Polish" value="NIESKOŃCZONY GENERATOR" />
+			<Property name="Dutch" value="ONEINDIGE GENERATOR" />
+			<Property name="Portuguese" value="GERADOR INFINITO" />
+			<Property name="LatinAmericanSpanish" value="GENERADOR INFINITO" />
+			<Property name="BrazilianPortuguese" value="GERADOR INFINITO" />
+			<Property name="SimplifiedChinese" value="无限发电机" />
+			<Property name="TraditionalChinese" value="無限發電機" />
+			<Property name="TencentChinese" value="无限发电机" />
+			<Property name="Korean" value="무한 발전기" />
+			<Property name="Japanese" value="無限発電機" />
+			<Property name="USEnglish" value="INFINITE GENERATOR" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_GENE_NAME_L" />
+			<Property name="English" value="Infinite Generator" />
+			<Property name="French" value="Générateur infini" />
+			<Property name="Italian" value="Generatore infinito" />
+			<Property name="German" value="Unendlicher Generator" />
+			<Property name="Spanish" value="Generador infinito" />
+			<Property name="Russian" value="Бесконечный генератор" />
+			<Property name="Polish" value="Nieskończony generator" />
+			<Property name="Dutch" value="Oneindige generator" />
+			<Property name="Portuguese" value="Gerador infinito" />
+			<Property name="LatinAmericanSpanish" value="Generador infinito" />
+			<Property name="BrazilianPortuguese" value="Gerador infinito" />
+			<Property name="SimplifiedChinese" value="无限发电机" />
+			<Property name="TraditionalChinese" value="無限發電機" />
+			<Property name="TencentChinese" value="无限发电机" />
+			<Property name="Korean" value="무한 발전기" />
+			<Property name="Japanese" value="無限発電機" />
+			<Property name="USEnglish" value="Infinite Generator" />
+		</Property>
+		<Property name="Table" value="TkLocalisationEntry">
+			<Property name="Id" value="CG_GENE_DESC" />
+			<Property name="English" value="Powers the whole base at all times, with no fuel and no sunlight. No upkeep." />
+			<Property name="French" value="Alimente toute la base en continu, sans carburant ni soleil. Aucun entretien." />
+			<Property name="Italian" value="Alimenta tutta la base senza interruzioni, senza carburante né sole. Nessuna manutenzione." />
+			<Property name="German" value="Versorgt die ganze Basis ständig mit Strom, ohne Treibstoff und ohne Sonne. Keine Wartung." />
+			<Property name="Spanish" value="Alimenta toda la base sin interrupción, sin combustible ni sol. Sin mantenimiento." />
+			<Property name="Russian" value="Постоянно питает всю базу без топлива и солнца. Не требует обслуживания." />
+			<Property name="Polish" value="Stale zasila całą bazę, bez paliwa i słońca. Nie wymaga obsługi." />
+			<Property name="Dutch" value="Voorziet de hele basis voortdurend van stroom, zonder brandstof of zon. Geen onderhoud." />
+			<Property name="Portuguese" value="Alimenta toda a base sem parar, sem combustível nem sol. Sem manutenção." />
+			<Property name="LatinAmericanSpanish" value="Alimenta toda la base sin interrupción, sin combustible ni sol. Sin mantenimiento." />
+			<Property name="BrazilianPortuguese" value="Alimenta toda a base sem parar, sem combustível nem sol. Sem manutenção." />
+			<Property name="SimplifiedChinese" value="持续为整个基地供电，无需燃料和阳光，也无需维护。" />
+			<Property name="TraditionalChinese" value="持續為整個基地供電，不需燃料和陽光，也不需維護。" />
+			<Property name="TencentChinese" value="持续为整个基地供电，无需燃料和阳光，也无需维护。" />
+			<Property name="Korean" value="연료나 햇빛 없이 기지 전체에 계속 전력을 공급합니다. 관리가 필요 없습니다." />
+			<Property name="Japanese" value="燃料も日光も使わず、拠点全体に電力を供給し続ける。手入れは不要。" />
+			<Property name="USEnglish" value="Powers the whole base at all times, with no fuel and no sunlight. No upkeep." />
+		</Property>
+	</Property>
+</Data>
