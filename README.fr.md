@@ -38,7 +38,7 @@ Ferme d'abord le jeu, et garde une copie de ta sauvegarde.
 
 Si tu utilises aussi un mod qui ajoute beaucoup de pièces de construction, le jeu peut manquer de place pour les prises : les blocs apparaissent alors sans prises. Charger Asterhall Circuits en premier règle ce problème. Choisis une seule façon :
 
-- **Avec [Startuner](https://github.com/clement669/nms-mod-config-menu)** (gratuit, facultatif) : installe le mod, lance le jeu une fois jusqu'au menu, ferme-le, puis ouvre Startuner. Il place le mod en premier tout seul, et permet de régler les portées et les délais.
+- **Avec [Startuner](https://github.com/asterhall-nms/startuner)** (gratuit, facultatif) : installe le mod, lance le jeu une fois jusqu'au menu, ferme-le, puis ouvre Startuner. Il place le mod en premier tout seul, et permet de régler les portées et les délais.
 - **Avec `Asterhall-Circuits-Load-first.zip`**, sur la même page de téléchargement : décompresse-le, ferme le jeu et double-clique sur le fichier .bat. Il fait une copie de sauvegarde et peut annuler son changement.
 
 Si tu n'utilises que de petits mods, tu n'as sans doute rien à faire.

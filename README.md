@@ -38,7 +38,7 @@ Close the game first, and keep a copy of your save.
 
 If you also use a mod that adds a lot of building parts, the game can run out of room for wire sockets: the blocks then appear without sockets. Loading Asterhall Circuits first fixes this. Pick one way:
 
-- **With [Startuner](https://github.com/clement669/nms-mod-config-menu)** (free, optional): install the mod, start the game once up to the menu, close it, then open Startuner. It puts the mod first by itself, and lets you change the ranges and delays.
+- **With [Startuner](https://github.com/asterhall-nms/startuner)** (free, optional): install the mod, start the game once up to the menu, close it, then open Startuner. It puts the mod first by itself, and lets you change the ranges and delays.
 - **With `Asterhall-Circuits-Load-first.zip`**, from the same download page: extract it, close the game and double-click the .bat file. It makes a backup and can undo its change.
 
 If you only use small mods, you probably have nothing to do.
